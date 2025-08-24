@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimodal AI Project Framework</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Fixed Navigation Header -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2><i class="fas fa-brain"></i> Multimodal AI Framework</h2>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search framework..." id="searchInput">
+                    <button class="search-btn" aria-label="Search">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <a href="#home" class="nav-link active" data-section="home">
+                    <i class="fas fa-home"></i> Home
+                </a>
+                <a href="#architecture" class="nav-link" data-section="architecture">
+                    <i class="fas fa-sitemap"></i> Architecture
+                </a>
+                <a href="#data-ingestion" class="nav-link" data-section="data-ingestion">
+                    <i class="fas fa-database"></i> Data Pipeline
+                </a>
+                <a href="#feature-extraction" class="nav-link" data-section="feature-extraction">
+                    <i class="fas fa-cogs"></i> Features
+                </a>
+                <a href="#fusion" class="nav-link" data-section="fusion">
+                    <i class="fas fa-link"></i> Fusion
+                </a>
+                <a href="#reasoning" class="nav-link" data-section="reasoning">
+                    <i class="fas fa-lightbulb"></i> Reasoning
+                </a>
+                <a href="#applications" class="nav-link" data-section="applications">
+                    <i class="fas fa-rocket"></i> Applications
+                </a>
+                <a href="#scalability" class="nav-link" data-section="scalability">
+                    <i class="fas fa-chart-line"></i> Scalability
+                </a>
+                <a href="#interpretability" class="nav-link" data-section="interpretability">
+                    <i class="fas fa-eye"></i> Interpretability
+                </a>
+                <a href="#evaluation" class="nav-link" data-section="evaluation">
+                    <i class="fas fa-clipboard-check"></i> Evaluation
+                </a>
+                <a href="#roadmap" class="nav-link" data-section="roadmap">
+                    <i class="fas fa-route"></i> Roadmap
+                </a>
+            </div>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <div class="main-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-content">
+                <h4><i class="fas fa-compass"></i> Quick Navigation</h4>
+                <nav class="sidebar-nav" id="sidebarNav">
+                    <!-- Dynamic sidebar content will be populated by JavaScript -->
+                </nav>
+                <div class="sidebar-progress">
+                    <div class="progress-label">Progress</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-text" id="progressText">0%</div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content">
+            <!-- Breadcrumb Navigation -->
+            <div class="breadcrumb" id="breadcrumb">
+                <span>Home</span>
+            </div>
+
+            <!-- Home Page -->
+            <section id="home-page" class="page active">
+                <!-- Hero Section -->
+                <div class="hero">
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <i class="fas fa-star"></i> Framework v2.0
+                        </div>
+                        <h1>Multimodal AI Project: Framework and Implementation Guide</h1>
+                        <p class="hero-subtitle">Build intelligent systems that understand text, images, audio, and video with cutting-edge AI technology</p>
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">10</div>
+                                <div class="stat-label">Core Components</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">16</div>
+                                <div class="stat-label">Week Roadmap</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">4</div>
+                                <div class="stat-label">Modalities</div>
+                            </div>
+                        </div>
+                        <div class="hero-recommendation">
+                            <h3><i class="fas fa-lightbulb"></i> Key Recommendation</h3>
+                            <p>Build a modular, end-to-end system with interchangeable components—data ingestion, feature extraction, fusion, reasoning, and deployment—so you can iteratively innovate on each axis (modalities, inference, scalability, creativity) while ensuring reproducibility, interpretability, and performance.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Overview Cards -->
+                <div class="overview-grid">
+                    <div class="overview-card" data-section="architecture">
+                        <div class="card-icon">
+                            <i class="fas fa-sitemap"></i>
+                        </div>
+                        <h3>System Architecture</h3>
+                        <p>Flexible pipeline with 6 interchangeable components for modular development</p>
+                        <div class="card-footer">
+                            <span class="card-number">01</span>
+                            <span class="card-difficulty">Beginner</span>
+                        </div>
+                    </div>
+                    <div class="overview-card" data-section="data-ingestion">
+                        <div class="card-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>Data Ingestion</h3>
+                        <p>Efficient pipelines for text, image, audio, and video processing at scale</p>
+                        <div class="card-footer">
+                            <span class="card-number">02</span>
+                            <span class="card-difficulty">Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="overview-card" data-section="feature-extraction">
+                        <div class="card-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>Feature Extraction</h3>
+                        <p>Per-modal encoders using state-of-the-art transformer and CNN architectures</p>
+                        <div class="card-footer">
+                            <span class="card-number">03</span>
+                            <span class="card-difficulty">Advanced</span>
+                        </div>
+                    </div>
+                    <div class="overview-card" data-section="fusion">
+                        <div class="card-icon">
+                            <i class="fas fa-link"></i>
+                        </div>
+                        <h3>Fusion & Representation</h3>
+                        <p>Early, late, and hybrid fusion approaches for joint multimodal understanding</p>
+                        <div class="card-footer">
+                            <span class="card-number">04</span>
+                            <span class="card-difficulty">Advanced</span>
+                        </div>
+                    </div>
+                    <div class="overview-card" data-section="reasoning">
+                        <div class="card-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Reasoning & Inference</h3>
+                        <p>Neuro-symbolic reasoning with memory chains and logical constraints</p>
+                        <div class="card-footer">
+                            <span class="card-number">05</span>
+                            <span class="card-difficulty">Expert</span>
+                        </div>
+                    </div>
+                    <div class="overview-card" data-section="applications">
+                        <div class="card-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Novel Applications</h3>
+                        <p>Beyond generation: QA, cross-modal retrieval, and interactive assistants</p>
+                        <div class="card-footer">
+                            <span class="card-number">06</span>
+                            <span class="card-difficulty">Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="overview-card" data-section="scalability">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Scalability</h3>
+                        <p>Distributed training and real-time inference optimization strategies</p>
+                        <div class="card-footer">
+                            <span class="card-number">07</span>
+                            <span class="card-difficulty">Advanced</span>
+                        </div>
+                    </div>
+                    <div class="overview-card" data-section="interpretability">
+                        <div class="card-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Interpretability</h3>
+                        <p>Attention visualizations, symbolic traces, and counterfactual explanations</p>
+                        <div class="card-footer">
+                            <span class="card-number">08</span>
+                            <span class="card-difficulty">Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="overview-card" data-section="evaluation">
+                        <div class="card-icon">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <h3>Evaluation Strategy</h3>
+                        <p>Comprehensive metrics for integration, reasoning, scalability, and creativity</p>
+                        <div class="card-footer">
+                            <span class="card-number">09</span>
+                            <span class="card-difficulty">Beginner</span>
+                        </div>
+                    </div>
+                    <div class="overview-card" data-section="roadmap">
+                        <div class="card-icon">
+                            <i class="fas fa-route"></i>
+                        </div>
+                            <h3>Implementation Roadmap</h3>
+                            <p>16-week phased approach from prototype to production deployment</p>
+                        <div class="card-footer">
+                            <span class="card-number">10</span>
+                            <span class="card-difficulty">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="quick-actions">
+                    <h3><i class="fas fa-bolt"></i> Quick Actions</h3>
+                    <div class="action-buttons">
+                        <button class="action-btn" data-action="download">
+                            <i class="fas fa-download"></i>
+                            Download Framework
+                        </button>
+                        <button class="action-btn" data-action="demo">
+                            <i class="fas fa-play"></i>
+                            View Demo
+                        </button>
+                        <button class="action-btn" data-action="docs">
+                            <i class="fas fa-book"></i>
+                            Documentation
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Architecture Page -->
+            <section id="architecture-page" class="page">
+                <h1><i class="fas fa-sitemap"></i> System Architecture Overview</h1>
+                <div class="content-section">
+                    <p class="section-description">A flexible pipeline that cleanly separates components for maximum modularity and extensibility.</p>
+                    
+                    <div class="architecture-diagram">
+                        <h3><i class="fas fa-project-diagram"></i> Core Components Pipeline</h3>
+                        <div class="pipeline-flow">
+                            <div class="pipeline-component" data-tooltip="Handles data loading, preprocessing, and augmentation">
+                                <div class="component-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <h4>Data Ingestion & Preprocessing</h4>
+                                <p>Streaming & batched loaders</p>
+                                <div class="component-status">Ready</div>
+                            </div>
+                            <div class="pipeline-arrow">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                            <div class="pipeline-component" data-tooltip="Extracts features from each modality using specialized encoders">
+                                <div class="component-icon">
+                                    <i class="fas fa-cogs"></i>
+                                </div>
+                                <h4>Feature Extraction</h4>
+                                <p>Per-Modal Encoders</p>
+                                <div class="component-status">Ready</div>
+                            </div>
+                            <div class="pipeline-arrow">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                            <div class="pipeline-component" data-tooltip="Combines features from multiple modalities into unified representations">
+                                <div class="component-icon">
+                                    <i class="fas fa-link"></i>
+                                </div>
+                                <h4>Fusion & Joint Representation</h4>
+                                <p>Multimodal alignment</p>
+                                <div class="component-status">Ready</div>
+                            </div>
+                            <div class="pipeline-arrow">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                            <div class="pipeline-component" data-tooltip="Performs logical reasoning and inference using the fused representations">
+                                <div class="component-icon">
+                                    <i class="fas fa-lightbulb"></i>
+                                </div>
+                                <h4>Reasoning & Inference</h4>
+                                <p>Logical processing</p>
+                                <div class="component-status">Ready</div>
+                            </div>
+                            <div class="pipeline-arrow">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                            <div class="pipeline-component" data-tooltip="Outputs specific task results like classification or generation">
+                                <div class="component-icon">
+                                    <i class="fas fa-terminal"></i>
+                                </div>
+                                <h4>Task-Specific Heads</h4>
+                                <p>Classification, Generation, Retrieval</p>
+                                <div class="component-status">Ready</div>
+                            </div>
+                            <div class="pipeline-arrow">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                            <div class="pipeline-component" data-tooltip="Monitors performance and handles production deployment">
+                                <div class="component-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <h4>Monitoring & Deployment</h4>
+                                <p>Explainability & Production</p>
+                                <div class="component-status">Ready</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="architecture-controls">
+                        <button class="control-btn" data-action="test-pipeline">
+                            <i class="fas fa-play"></i> Test Pipeline
+                        </button>
+                        <button class="control-btn" data-action="export-architecture">
+                            <i class="fas fa-download"></i> Export Diagram
+                        </button>
+                        <button class="control-btn" data-action="simulate">
+                            <i class="fas fa-cog"></i> Simulate
+                        </button>
+                    </div>
+
+                    <div class="info-box">
+                        <h4><i class="fas fa-info-circle"></i> Key Design Principle</h4>
+                        <p>Each block can be swapped, extended, or instrumented for logging and analysis, enabling iterative development and optimization.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Data Ingestion Page -->
+            <section id="data-ingestion-page" class="page">
+                <h1>Data Ingestion & Efficient Pipelines</h1>
+                <div class="content-section">
+                    <p class="section-description">Design streaming or batched loaders that support text, images, audio, and video at terabyte scale.</p>
+
+                    <div class="feature-grid">
+                        <div class="feature-card">
+                            <h3>Supported Frameworks</h3>
+                            <ul>
+                                <li>Apache Beam - Distributed processing</li>
+                                <li>DALI - GPU-accelerated prefetching</li>
+                            </ul>
+                        </div>
+                        <div class="feature-card">
+                            <h3>Core Features</h3>
+                            <ul>
+                                <li>GPU-accelerated prefetching</li>
+                                <li>Real-time augmentation</li>
+                                <li>Intelligent sharding</li>
+                                <li>Efficient caching</li>
+                                <li>Lazy decoding</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="enhancement-section">
+                        <h3>Brownie-Point Enhancements</h3>
+                        <div class="enhancement-items">
+                            <div class="enhancement-item">
+                                <h4>Synthetic Data Generation</h4>
+                                <p>On-the-fly text paraphrasing, image style transfer, and audio mixing for data augmentation</p>
+                            </div>
+                            <div class="enhancement-item">
+                                <h4>Dynamic Prefetch Buffers</h4>
+                                <p>Automatically tuned to compute load for optimal real-time responsiveness</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Feature Extraction Page -->
+            <section id="feature-extraction-page" class="page">
+                <h1>Per-Modal Feature Extraction</h1>
+                <div class="content-section">
+                    <p class="section-description">State-of-the-art encoders tailored for each modality with contrastive pretraining alignment.</p>
+
+                    <div class="modality-tabs">
+                        <div class="tab-buttons">
+                            <button class="tab-button active" data-tab="text">Text</button>
+                            <button class="tab-button" data-tab="image">Image</button>
+                            <button class="tab-button" data-tab="audio">Audio</button>
+                            <button class="tab-button" data-tab="video">Video</button>
+                        </div>
+
+                        <div class="tab-content">
+                            <div id="text-tab" class="tab-panel active">
+                                <h3>Text Processing</h3>
+                                <p><strong>Method:</strong> Transformer encoder with domain-specific adapters</p>
+                                <p><strong>Examples:</strong> RoBERTa, BERT</p>
+                                <p><strong>Features:</strong> Domain-specific adapters for specialized tasks</p>
+                            </div>
+                            <div id="image-tab" class="tab-panel">
+                                <h3>Image Processing</h3>
+                                <p><strong>Method:</strong> Vision Transformer or CNN backbone</p>
+                                <p><strong>Examples:</strong> Swin-Transformer</p>
+                                <p><strong>Output:</strong> Patch embeddings for fine-grained analysis</p>
+                            </div>
+                            <div id="audio-tab" class="tab-panel">
+                                <h3>Audio Processing</h3>
+                                <p><strong>Method:</strong> 1D CNN or spectrogram-based transformer</p>
+                                <p><strong>Examples:</strong> wav2vec2</p>
+                                <p><strong>Features:</strong> Temporal audio pattern recognition</p>
+                            </div>
+                            <div id="video-tab" class="tab-panel">
+                                <h3>Video Processing</h3>
+                                <p><strong>Method:</strong> 3D CNN or per-frame ViT plus temporal self-attention</p>
+                                <p><strong>Features:</strong> Spatiotemporal feature extraction</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="best-practices">
+                        <h3>Best Practices</h3>
+                        <ul>
+                            <li>Use contrastive pretraining (e.g., CLIP, AudioCLIP) to align modalities early</li>
+                            <li>Fine-tune with small learning rates to preserve pretrained semantic structure</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fusion Page -->
+            <section id="fusion-page" class="page">
+                <h1>Fusion & Joint Representation</h1>
+                <div class="content-section">
+                    <p class="section-description">Multiple fusion strategies for effective multimodal integration.</p>
+
+                    <div class="fusion-comparison">
+                        <h3>Fusion Approaches</h3>
+                        <div class="fusion-grid">
+                            <div class="fusion-card">
+                                <h4>Early Fusion</h4>
+                                <p>Concatenate raw embeddings into a unified vector processed by a shared transformer</p>
+                            </div>
+                            <div class="fusion-card">
+                                <h4>Late Fusion</h4>
+                                <p>Independently process each modality to logits or embeddings, then ensemble or co-attention</p>
+                            </div>
+                            <div class="fusion-card">
+                                <h4>Hybrid Fusion</h4>
+                                <p>Multi-stage co-attention layers—first bimodal, then trimodal, etc.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="symbolic-neural">
+                        <h3>Symbolic + Neural Hybrid</h3>
+                        <p><strong>Approach:</strong> Extract symbolic attributes (scene graphs, semantic parsing) from each modality</p>
+                        <p><strong>Integration:</strong> Integrate as constraints or memory tokens in a neural reasoning transformer</p>
+                        <div class="example-box">
+                            <h4>Example Implementation</h4>
+                            <p>Use a neural theorem prover conditioned on vision-extracted scene graphs for robust inference</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Reasoning Page -->
+            <section id="reasoning-page" class="page">
+                <h1>Reasoning, Logical Inference & Contextual Understanding</h1>
+                <div class="content-section">
+                    <p class="section-description">Advanced reasoning capabilities with memory chains and neuro-symbolic integration.</p>
+
+                    <div class="reasoning-components">
+                        <div class="reasoning-item">
+                            <h3>Memory Chains</h3>
+                            <p>Incorporate memory chains (e.g., Recurrent Entity Networks) that track entities and events across frames/text/audio clips</p>
+                        </div>
+                        <div class="reasoning-item">
+                            <h3>Neuro-Symbolic Reasoner</h3>
+                            <p>Integrate a neuro-symbolic reasoner (e.g., LogicTensorNetworks) to enforce relational constraints</p>
+                        </div>
+                        <div class="reasoning-item">
+                            <h3>Counterfactual Querying</h3>
+                            <p>Implement counterfactual querying to test robustness (e.g., "What if object X were absent?")</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Applications Page -->
+            <section id="applications-page" class="page">
+                <h1>Novel Applications Beyond Generative Tasks</h1>
+                <div class="content-section">
+                    <p class="section-description">Innovative applications that leverage multimodal AI capabilities for practical solutions.</p>
+
+                    <div class="applications-grid">
+                        <div class="application-card">
+                            <h3>Multimodal Question Answering + Explanation</h3>
+                            <p>Visual + textual QA that returns both an answer and a symbolic proof trace</p>
+                        </div>
+                        <div class="application-card">
+                            <h3>Cross-Modal Retrieval with Reasoning</h3>
+                            <p>Retrieve videos or audio segments based on complex text queries</p>
+                            <div class="example">
+                                <strong>Example:</strong> "Find clips where a person gestures 'hello' after saying 'goodbye'"
+                            </div>
+                        </div>
+                        <div class="application-card">
+                            <h3>Interactive Assistants</h3>
+                            <p>Real-time fusion of live camera, speech, and text chat to guide users (e.g., in repair tasks), with on-the-fly visual overlays</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Scalability Page -->
+            <section id="scalability-page" class="page">
+                <h1>Scalability & Real-Time Responsiveness</h1>
+                <div class="content-section">
+                    <p class="section-description">Enterprise-grade scalability and optimization strategies.</p>
+
+                    <div class="scalability-sections">
+                        <div class="scalability-item">
+                            <h3>Distributed Training</h3>
+                            <p>Use model parallelism (e.g., DeepSpeed ZeRO) and data parallelism across GPUs/TPUs</p>
+                        </div>
+                        <div class="scalability-item">
+                            <h3>Inference Serving</h3>
+                            <p>Deploy with Triton Inference Server or NVIDIA TensorRT with batched GPU inference</p>
+                        </div>
+                        <div class="scalability-item">
+                            <h3>Latency Optimization</h3>
+                            <p>Quantize encoders and prune rarely used attention heads; utilize asynchronous pipelines</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Interpretability Page -->
+            <section id="interpretability-page" class="page">
+                <h1>Interpretability & Explainability</h1>
+                <div class="content-section">
+                    <p class="section-description">Advanced explainability methods for understanding model decisions.</p>
+
+                    <div class="interpretability-methods">
+                        <div class="method-card">
+                            <h3>Attention-Based Visualizations</h3>
+                            <p>Show which text tokens or image patches drove each prediction</p>
+                        </div>
+                        <div class="method-card">
+                            <h3>Hybrid Symbolic Traces</h3>
+                            <p>Present extracted rules or graph paths that led to an inference</p>
+                        </div>
+                        <div class="method-card">
+                            <h3>Counterfactual Explanations</h3>
+                            <p>Automatically generate "what-if" examples to show decision boundaries</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Evaluation Page -->
+            <section id="evaluation-page" class="page">
+                <h1>Evaluation Strategy</h1>
+                <div class="content-section">
+                    <p class="section-description">Comprehensive evaluation framework across multiple dimensions.</p>
+
+                    <div class="evaluation-table">
+                        <table class="criteria-table">
+                            <thead>
+                                <tr>
+                                    <th>Criterion</th>
+                                    <th>Metrics & Methods</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Multimodal Integration & Synergy</td>
+                                    <td>Retrieval accuracy (recall@k) on cross-modal retrieval; alignment consistency</td>
+                                </tr>
+                                <tr>
+                                    <td>Reasoning Depth & Accuracy</td>
+                                    <td>Benchmark on HOTPOTQA-MM, Multimodal Entailment; symbolic proof success rate</td>
+                                </tr>
+                                <tr>
+                                    <td>Technical Sophistication & Scalability</td>
+                                    <td>Throughput (samples/sec), model size (FLOPs), GPU memory footprint</td>
+                                </tr>
+                                <tr>
+                                    <td>Creativity & Out-of-the-Box Thinking</td>
+                                    <td>Novelty score via human evaluation; new task discovery</td>
+                                </tr>
+                                <tr>
+                                    <td>Interpretability & Explainability</td>
+                                    <td>Human rating on explanation quality; fidelity metrics</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Roadmap Page -->
+            <section id="roadmap-page" class="page">
+                <h1>Implementation Roadmap</h1>
+                <div class="content-section">
+                    <p class="section-description">16-week structured implementation plan with clear milestones.</p>
+
+                    <div class="timeline">
+                        <div class="timeline-phase" data-phase="1">
+                            <div class="phase-header">
+                                <h3>Prototype Phase</h3>
+                                <span class="phase-duration">Weeks 1–4</span>
+                            </div>
+                            <div class="phase-content">
+                                <ul>
+                                    <li>Set up data loaders</li>
+                                    <li>Integrate two modalities (e.g., text + image) with CLIP-style pretraining</li>
+                                    <li>Baseline reasoning model on small QA or entailment dataset</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-phase" data-phase="2">
+                            <div class="phase-header">
+                                <h3>Scaling & Fusion Phase</h3>
+                                <span class="phase-duration">Weeks 5–10</span>
+                            </div>
+                            <div class="phase-content">
+                                <ul>
+                                    <li>Add audio/video pipelines</li>
+                                    <li>Implement hybrid fusion layers</li>
+                                    <li>Develop symbolic extraction modules (scene graph, semantic parse)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-phase" data-phase="3">
+                            <div class="phase-header">
+                                <h3>Application & Evaluation Phase</h3>
+                                <span class="phase-duration">Weeks 11–14</span>
+                            </div>
+                            <div class="phase-content">
+                                <ul>
+                                    <li>Build one end-user demo (e.g., multimodal assistant or retrieval system)</li>
+                                    <li>Run benchmarks, gather human evaluations, measure latency</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-phase" data-phase="4">
+                            <div class="phase-header">
+                                <h3>Polish & Documentation</h3>
+                                <span class="phase-duration">Weeks 15–16</span>
+                            </div>
+                            <div class="phase-content">
+                                <ul>
+                                    <li>Integrate explainability dashboards</li>
+                                    <li>Finalize code, Dockerize, write reports</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Page Navigation -->
+            <div class="page-navigation" id="pageNavigation">
+                <button class="nav-btn nav-prev" id="prevBtn">← Previous</button>
+                <button class="nav-btn nav-next" id="nextBtn">Next →</button>
+            </div>
+        </main>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">↑</button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Framework Sections</h4>
+                <ul class="footer-links">
+                    <li><a href="#architecture" data-section="architecture">System Architecture</a></li>
+                    <li><a href="#data-ingestion" data-section="data-ingestion">Data Ingestion</a></li>
+                    <li><a href="#feature-extraction" data-section="feature-extraction">Feature Extraction</a></li>
+                    <li><a href="#fusion" data-section="fusion">Fusion</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Implementation</h4>
+                <ul class="footer-links">
+                    <li><a href="#reasoning" data-section="reasoning">Reasoning</a></li>
+                    <li><a href="#applications" data-section="applications">Applications</a></li>
+                    <li><a href="#scalability" data-section="scalability">Scalability</a></li>
+                    <li><a href="#roadmap" data-section="roadmap">Roadmap</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Project Info</h4>
+                <p>Multimodal AI Framework v1.0</p>
+                <p>Last updated: August 24, 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
